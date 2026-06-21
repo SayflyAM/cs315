@@ -1,0 +1,380 @@
+/* style.css */
+/* ملف التنسيق الأساسي للموقع - يدعم اللغة العربية RTL */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    direction: rtl; /* الكتابة من اليمين إلى اليسار */
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+/* الترويسة والتذييل */
+.main-header {
+    text-align: center;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.main-footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+    font-size: 14px;
+    color: #777;
+}
+
+/* شريط التنقل */
+.nav-bar {
+    background-color: #f8f9fa;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e9ecef;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+/* الأزرار العامة */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #3498db;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+}
+
+.btn-add {
+    background-color: #2ecc71;
+}
+
+.btn-add:hover {
+    background-color: #27ae60;
+}
+
+.btn-cancel, .logout-btn {
+    background-color: #e74c3c;
+}
+
+.btn-cancel:hover, .logout-btn:hover {
+    background-color: #c0392b;
+}
+
+/* النماذج (Forms) */
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* لضمان توافق الحجم مع الـ Padding */
+    font-size: 16px;
+    background-color: #fff;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button[type="submit"]:hover {
+    background-color: #27ae60;
+}
+
+/* الرسائل والتنبيهات */
+.message {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.message.error {
+    background-color: #fde8e7;
+    color: #c0392b;
+    border: 1px solid #ebccd1;
+}
+
+.message.success {
+    background-color: #e8f8f0;
+    color: #27ae60;
+    border: 1px solid #d6e9c6;
+}
+
+.message.info {
+    background-color: #e8f4fd;
+    color: #2980b9;
+    border: 1px solid #bce8f1;
+}
+
+/* الجداول (Tables) */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.data-table th, .data-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.data-table th {
+    background-color: #34495e;
+    color: #fff;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* روابط العمليات في الجدول */
+.btn-action {
+    padding: 5px 10px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-action.edit {
+    background-color: #f39c12;
+}
+
+.btn-action.edit:hover {
+    background-color: #d35400;
+}
+
+.btn-action.delete {
+    background-color: #e74c3c;
+}
+
+.btn-action.delete:hover {
+    background-color: #c0392b;
+}
+
+/* حالات الحجوزات */
+.status {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.status.confirmed {
+    background-color: #2ecc71;
+}
+
+.status.pending {
+    background-color: #f39c12;
+}
+
+/* شبكة لوحة التحكم */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.dashboard-grid .card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 6px;
+    background-color: #fbfcfc;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.dashboard-grid .card a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* الصالات في الصفحة الرئيسية */
+.halls-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.hall-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 6px;
+    width: calc(50% - 10px);
+    box-sizing: border-box;
+    background-color: #fafcfb;
+}
+
+@media(max-width: 768px) {
+    .hall-card {
+        width: 100%;
+    }
+}
+
+.hall-card h3 {
+    margin-top: 0;
+}
+
+.hall-card .price {
+    font-size: 18px;
+    color: #27ae60;
+}
+
+/* نموذج التصفية والبحث */
+.filter-form {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #e2e2e2;
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.form-row > div {
+    flex: 1;
+}
+
+/* التقويم (Calendar) */
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.calendar-table th, .calendar-table td {
+    border: 1px solid #ccc;
+    padding: 15px 5px;
+    text-align: center;
+    width: 14.28%; /* تقسيم متساوي لـ 7 أعمدة */
+    height: 80px;
+    vertical-align: top;
+    position: relative;
+}
+
+.calendar-table th {
+    background-color: #2c3e50;
+    color: white;
+    height: auto;
+    padding: 10px 5px;
+}
+
+/* الخلايا */
+.calendar-table td.empty-day {
+    background-color: #f5f5f5;
+    cursor: default;
+}
+
+.calendar-table td.free {
+    background-color: #fff;
+}
+
+.calendar-table td.free a {
+    color: #2980b9;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.calendar-table td.free:hover {
+    background-color: #eaf2f8;
+}
+
+.calendar-table td.confirmed {
+    background-color: #27ae60;
+    color: white;
+}
+
+.calendar-table td.pending {
+    background-color: #f39c12;
+    color: white;
+}
+
+.calendar-table td.past {
+    background-color: #ddd;
+    color: #777;
+    cursor: not-allowed;
+}
+
+.calendar-table td .label {
+    font-size: 11px;
+    display: inline-block;
+    padding: 2px 5px;
+    border-radius: 3px;
+    background-color: rgba(255,255,255,0.25);
+    margin-top: 5px;
+}
